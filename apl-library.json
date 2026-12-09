@@ -1,20 +1,20 @@
 {
-  "name": "pysqlsync",
-  "package": "pysqlsync",
-  "version": "1.0.0",
-  "title": "مكتبة pysqlsync — مكتبة pysqlsync للغة APL للغة APL",
-  "description": "مكتبة pysqlsync للغة APL. كلمات عربية للغة APL تلف حزمة pysqlsync.",
-  "entry": "pysqlsync_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysqlsync"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysqlsync"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysqlsync"
+ "name": "pysqlsync",
+ "package": "pysqlsync",
+ "version": "1.0.0",
+ "title": "مكتبة pysqlsync للغة APL",
+ "description": "مكتبة pysqlsync للغة APL. كلمات عربية للغة APL تلف حزمة pysqlsync.",
+ "entry": "pysqlsync_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysqlsync"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysqlsync"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysqlsync"
 }
