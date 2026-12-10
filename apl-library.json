@@ -3,7 +3,7 @@
  "package": "pysqlsync",
  "version": "1.0.0",
  "title": "مكتبة pysqlsync للغة APL",
- "description": "مكتبة pysqlsync للغة APL. كلمات عربية للغة APL تلف حزمة pysqlsync.",
+ "description": "مزامنة مخططات القواعد وبياناتها بأسماء عربية: الإنشاء والنقل.",
  "entry": "pysqlsync_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
